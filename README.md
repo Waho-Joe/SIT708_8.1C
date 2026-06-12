@@ -1,4 +1,4 @@
-# SIT708 Task 8.1C - LLM ChatBot App
+# SIT708_8.1C
 
 ## Overview
 
